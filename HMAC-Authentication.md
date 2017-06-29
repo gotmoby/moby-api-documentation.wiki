@@ -4,7 +4,7 @@ If you do not have your api key and private key then contact moby for access.
 
 Here is a list of paraneters that need to be included in a hmac request
 
-| Request Parameter Name | Description                 | Value              |
+| Request Parameter Name | Location                    | Value              |
 |------------------------|-----------------------------|--------------------|
 | Authorization          | Header                      | {algorithm} {hash} |
 | apiKey                 | Header                      | {apiKey}           |
