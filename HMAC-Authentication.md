@@ -3,6 +3,7 @@ HMAC is used for stateless transactions with the api. Using HMAC you will not ha
 If you do not have your api key and private key then contact moby for access.
 
 Here is a list of paraneters that need to be included in a hmac request
+
 | Request Parameter Name | Description                 | Value              |
 |------------------------|-----------------------------|--------------------|
 | Authorization          | Header                      | {algorithm} {hash} |
@@ -10,6 +11,7 @@ Here is a list of paraneters that need to be included in a hmac request
 | timeStamp              | Body for Post / Url for GET | {timeStamp}        |
 
 Here is a list of place holder values that we use throughout this document
+
 | Placeholder Name | Description                                                                   |
 |------------------|-------------------------------------------------------------------------------|
 | {algorithm}      | The hashing algorithm that you used to hash the contents of the request       |
