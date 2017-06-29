@@ -1,12 +1,28 @@
-HMACis used for stateless transactions with the api. Using HMAC you will not have to hit the login route.
+HMAC is used for stateless transactions with the api. Using HMAC you will not have to hit the login route.
 
 If you do not have your api key and private key then contact moby for access.
 
-A timeStamp parameter is required to be placed in the post body for POST or in the URL for GET.
+Here is a list of paraneters that need to be included in a hmac request
+| Request Parameter Name | Description                 | Value              |
+|------------------------|-----------------------------|--------------------|
+| Authorization          | Header                      | {algorithm} {hash} |
+| apiKey                 | Header                      | {apiKey}           |
+| timeStamp              | Body for Post / Url for GET | {timeStamp}        |
 
-The `timeStamp` is in ISO 8601 format. Please use GMT. Other timezones seem to have difficulty. Y`YYY-MM-DDThh:mmTZD`. ex. `2016-11-23T16:48:35.627Z`
+Here is a list of place holder values that we use throughout this document
+| Placeholder Name | Description                                                                   |
+|------------------|-------------------------------------------------------------------------------|
+| {algorithm}      | The hashing algorithm that you used to hash the contents of the request       |
+| {hash}           | The hash that was created when the contents of the request were hashed        |
+| {apiKey}         | The public api key given to you by moby                                       |
+| {privateKey}     | The private api key given to you by moby that is used for hashing the request |
 
-In the header you must put
+
+A `timeStamp` parameter is required to be placed in the post body for POST or in the URL for GET.
+
+The `timeStamp` is in ISO 8601 format. Please use GMT. Other timezones seem to have difficulty. `YYYY-MM-DDThh:mmTZD`. ex. `2016-11-23T16:48:35.627Z`
+
+These fields will be required in any request that is using hmac
 
 ```
 Authorization: {algorithm} {hash}
