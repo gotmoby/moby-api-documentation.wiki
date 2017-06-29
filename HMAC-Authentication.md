@@ -4,13 +4,14 @@ If you do not have your api key and private key then contact moby for access.
 
 A timeStamp parameter is required to be placed in the post body for POST or in the URL for GET.
 
-The timeStamp is in ISO 8601 format. Please use GMT. Other timezones seem to have difficulty. YYYY-MM-DDThh:mmTZD. ex. 2016-11-23T16:48:35.627Z
+The `timeStamp` is in ISO 8601 format. Please use GMT. Other timezones seem to have difficulty. Y`YYY-MM-DDThh:mmTZD`. ex. `2016-11-23T16:48:35.627Z`
 
 In the header you must put
 
+```
 Authorization: {algorithm} {hash}
-
 apiKey: {apiKey}
+```
 
 The raw body on post or the url (not including the base url) in GET is then hashed and put the in Authorization header.
 
