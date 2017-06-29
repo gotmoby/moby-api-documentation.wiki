@@ -1,5 +1,3 @@
-# HMAC Authentication
-
 HMACis used for stateless transactions with the api. Using HMAC you will not have to hit the login route.
 
 If you do not have your api key and private key then contact moby for access.
