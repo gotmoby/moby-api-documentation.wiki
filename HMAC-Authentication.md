@@ -2,7 +2,7 @@ HMAC is used for stateless transactions with the api. Using HMAC you will not ha
 
 If you do not have your api key and private key then contact moby for access.
 
-Here is a list of paraneters that need to be included in a hmac request
+Here is a list of required parameters that need to be included in a hmac request
 
 | Request Parameter Name | Location                    | Value              |
 |------------------------|-----------------------------|--------------------|
@@ -18,32 +18,34 @@ Here is a list of place holder values that we use throughout this document
 | {algorithm}      | The hashing algorithm that you used to hash the contents of the request                                                |
 | {hash}           | The hash that was created when the contents of the request were hashed                                                 |
 | {apiKey}         | The public api key given to you by moby                                                                                |
-| {privateKey}     | The private api key given to you by moby that is used for hashing the request                                          |
+| {privateKey}     | The private api key given to you by moby that is used for hashing the request                                     |
 | {timeStamp}      | The time of the request in ISO 8601 format. Please use GMT. Schema: YYYY-MM-DDThh:mmTZD.  ex. 2016-11-23T16:48:35.627Z |
 
 
-A `timeStamp` parameter is required to be placed in the post body for POST or in the URL for GET.
-
-The `timeStamp` is in ISO 8601 format. Please use GMT. Other timezones seem to have difficulty. `YYYY-MM-DDThh:mmTZD`. ex. `2016-11-23T16:48:35.627Z`
-
-These fields will be required in any request that is using hmac
+### Supported Hashing Algorithms
 
 ```
-Authorization: {algorithm} {hash}
-apiKey: {apiKey}
+  "md2", "md4", "md5", "sha1", "sha224", "sha256", "sha384", "sha512", "ripemd128", "ripemd160",
+  "ripemd256", "ripemd320", "whirlpool", "tiger128,3", "tiger160,3", "tiger192,3", "tiger128,4",
+  "tiger160,4", "tiger192,4", "snefru", "snefru256", "gost", "gost-crypto", "adler32", "crc32",
+  "crc32b", "fnv132", "fnv1a32", "fnv164", "fnv1a64", "joaat", "haval128,3", "haval160,3", "haval192,3",
+  "haval224,3", "haval256,3", "haval128,4", "haval160,4", "haval192,4", "haval224,4", "haval256,4",
+  "haval128,5", "haval160,5", "haval192,5", "haval224,5", "haval256,5"
 ```
 
-The raw body on post or the url (not including the base url) in GET is then hashed and put the in Authorization header.
 
-Example GET Request using HMAC
-```
- GET https://staging.gotmoby.com/api/drivers-licenses?perPage=30&timeStamp=2016-11-23T18:54:37.991Z HTTP/1.1
-  Host: staging.gotmoby.com
-  Authorization: sha1 OxtHeHzKEVsTrbzL0Lw00dj/5CQ=
-  apiKey: a396982d5a4116abc3453564fe346ed9
-```
+### Hashing
 
-### Hashing using PHP
+There are two different ways to hash a request. 
+
+For GET:
+
+You must hash the url not including the baseurl. ex. staing.gotmoby.com/api would not be included
+
+For POST:
+
+You must hash the raw post body.
+
 These are the steps that will be taken in PHP, the same steps with different code will be required in any other language.
 
 Hash the contents using using hmac with the algorithm you would like to use. Make sure that you get the binary output from the hmac hash.
@@ -62,15 +64,12 @@ place the algorithm that you used in the {algorithm} location
 
 
 
-### Supported Hashing Algorithms
-
+Example GET Request using HMAC
 ```
-  "md2", "md4", "md5", "sha1", "sha224", "sha256", "sha384", "sha512", "ripemd128", "ripemd160",
-  "ripemd256", "ripemd320", "whirlpool", "tiger128,3", "tiger160,3", "tiger192,3", "tiger128,4",
-  "tiger160,4", "tiger192,4", "snefru", "snefru256", "gost", "gost-crypto", "adler32", "crc32",
-  "crc32b", "fnv132", "fnv1a32", "fnv164", "fnv1a64", "joaat", "haval128,3", "haval160,3", "haval192,3",
-  "haval224,3", "haval256,3", "haval128,4", "haval160,4", "haval192,4", "haval224,4", "haval256,4",
-  "haval128,5", "haval160,5", "haval192,5", "haval224,5", "haval256,5"
+ GET https://staging.gotmoby.com/api/drivers-licenses?perPage=30&timeStamp=2016-11-23T18:54:37.991Z HTTP/1.1
+  Host: staging.gotmoby.com
+  Authorization: sha1 OxtHeHzKEVsTrbzL0Lw00dj/5CQ=
+  apiKey: a396982d5a4116abc3453564fe346ed9
 ```
 
 
