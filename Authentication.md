@@ -1,1 +1,7 @@
-Authentication Options: [HMAC](https://github.com/gotmoby/moby-api-documentation/wiki/HMAC-Authentication) and [JWT]()
+There are two different authentication methods currently available with the api.
+
+[HMAC](https://github.com/gotmoby/moby-api-documentation/wiki/HMAC-Authentication) 
+
+and 
+
+[JWT]()
