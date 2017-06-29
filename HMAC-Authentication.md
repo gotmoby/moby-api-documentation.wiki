@@ -12,12 +12,14 @@ Here is a list of paraneters that need to be included in a hmac request
 
 Here is a list of place holder values that we use throughout this document
 
-| Placeholder Name | Description                                                                   |
-|------------------|-------------------------------------------------------------------------------|
-| {algorithm}      | The hashing algorithm that you used to hash the contents of the request       |
-| {hash}           | The hash that was created when the contents of the request were hashed        |
-| {apiKey}         | The public api key given to you by moby                                       |
-| {privateKey}     | The private api key given to you by moby that is used for hashing the request |
+
+| Placeholder Name | Description                                                                                                            |
+|------------------|------------------------------------------------------------------------------------------------------------------------|
+| {algorithm}      | The hashing algorithm that you used to hash the contents of the request                                                |
+| {hash}           | The hash that was created when the contents of the request were hashed                                                 |
+| {apiKey}         | The public api key given to you by moby                                                                                |
+| {privateKey}     | The private api key given to you by moby that is used for hashing the request                                          |
+| {timeStamp}      | The time of the request in ISO 8601 format. Please use GMT. Schema: YYYY-MM-DDThh:mmTZD.  ex. 2016-11-23T16:48:35.627Z |
 
 
 A `timeStamp` parameter is required to be placed in the post body for POST or in the URL for GET.
