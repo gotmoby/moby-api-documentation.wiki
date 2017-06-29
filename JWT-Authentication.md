@@ -7,6 +7,7 @@ In order to use JWT you must first make a request to the login route. A token wi
 Please visit the [login route](https://documentation.gotmoby.com/#29ce2ba7-e328-e882-cf44-d52041c78abf) documentation for how to retrieve your token.
 
 The following parameter must be added to every request 
+
 | Parameter Name                   | Location |
 |----------------------------------|----------|
 | Authorization: Bearer {jwtToken} | Header   |
