@@ -1,4 +1,4 @@
-#HMAC 
+# HMAC Authentication
 
 HMACis used for stateless transactions with the api. Using HMAC you will not have to hit the login route.
 
