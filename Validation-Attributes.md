@@ -1,4 +1,4 @@
-### Recommended Attributes
+### Recommended License Attributes
 
 * strDateofExpiry
 * strDateofIssue
