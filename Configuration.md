@@ -39,7 +39,9 @@ You will need to configure these configuration values to your needs:
 * licenseAttributesToCheck
 * licenseAttributesToStore
 
-For more information on license attributes [view the possible values](https://github.com/gotmoby/moby-api-documentation/wiki/Validation-Attributes)
+Although the value returned from either of the attributes are integers you can set the the values using identifiers. In a future release they will no longer give integers but identifiers instead.
+
+[view the possible values](https://github.com/gotmoby/moby-api-documentation/wiki/Validation-Attributes)
 
 If you want to be notified when a validation is reviewed with authentication then you will also need to configure
 
