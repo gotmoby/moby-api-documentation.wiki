@@ -6,7 +6,7 @@ Before you validate a document you must [create a validation resource](https://d
 
 After creating a validation you have a few choices to make:
 
-* upload assets separately
-* upload assets and submit the validation all at once
-* upload the assets and submit the validation all at once with out any of the assets getting stored.
+* [upload images separately](https://github.com/gotmoby/moby-api-documentation/wiki/Upload-Images-Separately)
+* [upload images and submit the validation all at once](https://github.com/gotmoby/moby-api-documentation/wiki/Upload-Images-with-submission)
+* [upload the images and submit the validation all at once with out any of the assets getting stored.](https://github.com/gotmoby/moby-api-documentation/wiki/Perform-in-memory-validation)
 
