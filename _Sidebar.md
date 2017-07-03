@@ -4,6 +4,7 @@
   * [HMAC Authentication](https://github.com/gotmoby/moby-api-documentation/wiki/HMAC-Authentication)
   * [JWT Authentication](https://github.com/gotmoby/moby-api-documentation/wiki/JWT-Authentication)
 * [Configuration](https://github.com/gotmoby/moby-api-documentation/wiki/Configuration)
+  * [Validation Attributes](https://github.com/gotmoby/moby-api-documentation/wiki/Validation-Attributes)
 * [Validation](https://github.com/gotmoby/moby-api-documentation/wiki/Validation)
   * [Upload Images Separately](https://github.com/gotmoby/moby-api-documentation/wiki/Upload-Images-Separately)
   * [Perform in memory validation](https://github.com/gotmoby/moby-api-documentation/wiki/Perform-in-memory-validation)
