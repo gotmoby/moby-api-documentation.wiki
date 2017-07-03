@@ -39,6 +39,8 @@ You will need to configure these configuration values to your needs:
 * licenseAttributesToCheck
 * licenseAttributesToStore
 
+For more information on license attributes [view the possible values](https://github.com/gotmoby/moby-api-documentation/wiki/Validation-Attributes)
+
 If you want to be notified when a validation is reviewed with authentication then you will also need to configure
 
 * eventBroadcastAuthentication
