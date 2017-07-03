@@ -24,6 +24,6 @@ If you have a `postBackUrl` set when creating the validation then the api will m
 * eventBroadcastHmacPrivateKey
 * eventBroadcastHmacPublicKey
 
-Lastly, after you are satisfied with your results and want to remove it from the admin dashboard then you can [delete the validation](https://documentation.gotmoby.com/#de2f8989-b13e-6298-56e1-14ee418657ed)
+Lastly, after you are satisfied with your results and want to remove the validation from the admin dashboard then you can [delete the validation](https://documentation.gotmoby.com/#de2f8989-b13e-6298-56e1-14ee418657ed)
 
 
