@@ -2,3 +2,5 @@
 
 
 all of the images can be uploaded with this request and validated.
+
+The images must be added as a file upload type do not base64 encode the images.
