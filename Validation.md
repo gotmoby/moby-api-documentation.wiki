@@ -10,7 +10,7 @@ After creating a validation you have a few choices to make:
 
 * [upload images separately](https://github.com/gotmoby/moby-api-documentation/wiki/Upload-Images-Separately)
 * [upload images and submit the validation all at once](https://github.com/gotmoby/moby-api-documentation/wiki/Upload-Images-with-submission)
-* [upload the images and submit the validation all at once with out any of the assets getting stored.](https://github.com/gotmoby/moby-api-documentation/wiki/Perform-in-memory-validation)
+* [upload the images and submit the validation all at once with out any of the images getting stored.](https://github.com/gotmoby/moby-api-documentation/wiki/Perform-in-memory-validation)
 
 The response from the submission will give you a status indicating the overall result of the document.
 
