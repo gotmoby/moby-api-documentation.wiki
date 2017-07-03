@@ -44,6 +44,9 @@
 * strPDF417Codec
 * strOther
 
+### Passport Attributes
+
+* Coming Soon
 
 ### All Attributes (use with caution. Not all have been tested)
 
