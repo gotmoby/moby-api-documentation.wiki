@@ -12,5 +12,7 @@ Postman Documentation
 
 [Configure your organization](https://documentation.gotmoby.com/#01bfb183-f44f-4bf5-5f9b-3de6971b7460)
 
+The previous route location /userconfig is deprecated. You can still view the documentation for those routes 
+[here](https://documentation.gotmoby.com/#38d7a58b-cc1e-6a1e-6123-1c6c547c9334)
 
 
