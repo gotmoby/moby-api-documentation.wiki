@@ -36,16 +36,16 @@ In order to save a configuration value you must specify the full name of the att
 
 You will need to configure these configuration values to your needs:
 
-licenseAttributesToCheck
-licenseAttributesToStore
+* licenseAttributesToCheck
+* licenseAttributesToStore
 
 If you want to be notified when a validation is reviewed with authentication then you will also need to configure
 
-eventBroadcastAuthentication
-eventBroadcastHmacPrivateKey
-eventBroadcastHmacPublicKey
+* eventBroadcastAuthentication
+* eventBroadcastHmacPrivateKey
+* eventBroadcastHmacPublicKey
 
 You can make the api return a successful result on every validation which will allow the api to run the validation in the background. You can check the real result later using the [Get Validation route](https://documentation.gotmoby.com/#d38b9416-f58a-ef49-f994-668410752e64).
 
-forceSuccessForCustomerResult
+* forceSuccessForCustomerResult
 
