@@ -8,4 +8,4 @@ Visit the [api reference](https://documentation.gotmoby.com/) for information on
 
 You can test out the API using the "Run in Postman" button in the top right hand corner of the API reference.
 
-Next step visit [Getting Started](https://github.com/gotmoby/moby-api-documentation/wiki/Getting-Started)
+Next, please visit [Getting Started](https://github.com/gotmoby/moby-api-documentation/wiki/Getting-Started)
