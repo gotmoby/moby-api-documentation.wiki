@@ -1,5 +1,5 @@
-There are two different authentication methods currently available with the api.
+There are two different authentication methods currently available with the API.
 
-Choose one in order to authenticate with the api.
+Choose one in order to authenticate with the API:
 
-[HMAC](https://github.com/gotmoby/moby-api-documentation/wiki/HMAC-Authentication) and [JWT](https://github.com/gotmoby/moby-api-documentation/wiki/JWT-Authentication)
+[HMAC](https://github.com/gotmoby/moby-api-documentation/wiki/HMAC-Authentication) or [JWT](https://github.com/gotmoby/moby-api-documentation/wiki/JWT-Authentication)
