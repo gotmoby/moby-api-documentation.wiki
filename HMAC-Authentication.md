@@ -29,7 +29,7 @@ Here is a list of place holder values that we use throughout this document
 
 There are two different ways to hash a request. 
 
-**For GET:** You must hash the url not including the baseurl. Example: staing.gotmoby.com/api would not be included.
+**For GET:** You must hash the url _not including_ the baseurl. Example: staing.gotmoby.com/api would not be included.
 
 **For POST:** You must hash the raw post body.
 
