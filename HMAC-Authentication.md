@@ -1,6 +1,6 @@
 HMAC is used for stateless transactions with the API. Using HMAC you will not have to hit the login route.
 
-If you do not have your api key and private key then contact moby for access.
+If you do not have your API key and private key then contact moby for access.
 
 Here is a list of required parameters that need to be included in an HMAC request
 
@@ -71,7 +71,7 @@ These are the steps that will be taken in PHP, In order to repeat the hashing pr
 
 timeStamp=2016-11-23T19%3A26%3A18.407Z&name=Test+Person&postBackUrl=test&uniqueId=my_test_id
 ```
-#### And the php code to generate that hash
+#### And the PHP code to generate that hash
 ```
 $hash = base64_encode( // we base64 encode the binary output from HMAC
   hash_hmac( 'sha1', // the algorithm used for the hashing
