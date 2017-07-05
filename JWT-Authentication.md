@@ -1,5 +1,5 @@
 
-JWT Authentication is not stateless. It is handy for creating a web app to communicate with the api.
+JWT Authentication is not stateless. It is handy for creating a web app to communicate with the API.
 
 In order to use JWT you must first make a request to the login route. A token will be handed back and should be placed in the header for all other requests to the api that require authentication.
 
