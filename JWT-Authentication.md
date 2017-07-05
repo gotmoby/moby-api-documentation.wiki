@@ -12,4 +12,4 @@ The following parameter must be added to every request
 |----------------------------------|----------|
 | Authorization: Bearer {jwtToken} | Header   |
 
-The token will last 15 minutes, then you must make another request to the login route to get another token.
+**The token will last 15 minutes, then you must make another request to the login route to get another token.**
