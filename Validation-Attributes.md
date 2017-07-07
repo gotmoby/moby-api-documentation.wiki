@@ -48,6 +48,7 @@
 
 * strDocumentClassCode
 * strIssuingStateCode
+* strSurnameAndGivenNames
 * strSurname
 * strGivenNames
 * strDocumentNumber
