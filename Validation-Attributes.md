@@ -46,6 +46,26 @@
 
 ### Passport Attributes
 
-* Coming Soon
+* strDocumentClassCode
+* strIssuingStateCode
+* strSurname
+* strGivenNames
+* strDocumentNumber
+* strDocumentNumberCheckDigit
+* strNationalityCode
+* strDateofBirth
+* strDateofBirthCheckDigit
+* strSex
+* strDateofExpiry
+* strDateofExpiryCheckDigit
+* strOptionalData
+* strOptionalDataCheckDigit
+* strFinalCheckDigit
+* strMRZStringsWithCorrectCheckSums
+* strIssuingStateName
+* strNationality
+* strAge
+* strRemainderTerm
+
 
 ##### [All Attributes (use with caution. Not all have been tested)](https://github.com/gotmoby/moby-api-documentation/wiki/All-Validation-Attributes)
