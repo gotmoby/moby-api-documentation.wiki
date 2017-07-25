@@ -1,4 +1,4 @@
-Welcome to the moby-api-documentation wiki!
+Moby Api Developer Guide
 
 API version: **0.5.1**
 
