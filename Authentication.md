@@ -1,8 +1,9 @@
 There are two different authentication methods currently available with the API.
 
 Choose one in order to authenticate with the API:
+Choose [HMAC](https://github.com/gotmoby/moby-api-documentation/wiki/HMAC-Authentication) to perform stateless authentication. You will use a public key and private key for this.
 
-[HMAC](https://github.com/gotmoby/moby-api-documentation/wiki/HMAC-Authentication) or [JWT](https://github.com/gotmoby/moby-api-documentation/wiki/JWT-Authentication)
+Choose [JWT](https://github.com/gotmoby/moby-api-documentation/wiki/JWT-Authentication) for token based authentication. This is good if you are authentication through a front end UI. This allows the user to login.
 
 
 #### Note 
