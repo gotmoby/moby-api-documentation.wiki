@@ -1,11 +1,16 @@
-Moby Api Developer Guide
+## Moby Api Developer Guide
 
-API version: **0.5.1**
+ - API version: **0.5.1**
 
-Please follow along the guide using the [Moby Postman Documentation](https://documentation.gotmoby.com/)
 
-Visit the [api reference](https://documentation.gotmoby.com/) for information on how to communicate with the api.
+### Api Reference (Postman Documentation)
 
-You can test out the API using the "Run in Postman" button in the top right hand corner of the API reference.
+The postman documentation shows how to communicate with the api routes provided by the moby api.
+Throughout the developer guide you will be given links that will link to the given route in the Postman documentation.
 
-Next, please visit [Getting Started](https://github.com/gotmoby/moby-api-documentation/wiki/Getting-Started)
+You can test out the API using the "Run in Postman" button in the top right hand corner of the Postman documentation page.
+
+[Moby Postman Documentation](https://documentation.gotmoby.com/)
+
+### Getting Started
+In order to validate licenses through the Moby Api you must perform some setup. Please visit [Getting Started](https://github.com/gotmoby/moby-api-documentation/wiki/Getting-Started) for a walk through.
