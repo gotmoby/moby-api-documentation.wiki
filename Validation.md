@@ -18,6 +18,12 @@ In order to validate a document you have to decide which validation method will 
 * [Upload the document images and submit the validation with images never touching disk.](https://github.com/gotmoby/moby-api-documentation/wiki/Perform-in-memory-validation)
 
 The response from the submission will give you a status indicating the overall result of the document.
+#### Status Codes 1-5
+1. The driver's license was validated and no issues were found
+2. One attribute of the driver's license did not match. this can happen from a misread and should be checked by a human
+3. The driver's license failed validation. Multiple attributes on the driver's license did not match
+4. The owner of the driver's license has not attempted to validate his/her driver's license yet. This is the default status code when a validation is created.
+5. The picture of the driver's license was too blurry and could not be read.
 
 ### Step 3 - Review the validation
 Now you can review the validation. A review process ensures that a human has looked at the validation results and confirms the validation was correct. Since the validation uses ocr to recognize values it can sometimes be wrong and should be reviewed by a person.
