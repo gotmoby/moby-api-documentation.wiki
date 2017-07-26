@@ -1,3 +1,5 @@
+Before validating a license you will want to set the attributes to use for validation and storage. Here is the list of the most popular and most readable attributes on a document.
+
 ### Recommended License Attributes
 
 * strDateofExpiry
