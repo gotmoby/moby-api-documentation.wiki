@@ -1,3 +1,5 @@
+This method is intended to be used with a front end UI as it is easy to upload each image individually so that you can preemptively start uploading images as soon as the user picks an image.
+
 You must upload each image separately using this method.
 
 * [Upload the front image](https://documentation.gotmoby.com/#293e1310-7f93-81d6-a586-c5c8e3a5ef41)
