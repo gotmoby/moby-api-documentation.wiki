@@ -17,6 +17,8 @@ In order to validate a document you have to decide which validation method will 
 * [Upload document images and submit the validation all at once](https://github.com/gotmoby/moby-api-documentation/wiki/Upload-Images-with-submission)
 * [Upload the document images and submit the validation with images never touching disk.](https://github.com/gotmoby/moby-api-documentation/wiki/Perform-in-memory-validation)
 
+When uploading the images please note that the maximum supported size for all the images in the validation is currently 4 MB. That is to say the sum of the sizes of all of the images used cannot be over that size.
+
 The response from the submission will give you a status indicating the overall result of the document. These status codes are meant for the customer. For example if you want the customer to always see a successful result then you can configure that using the configuration.
 
 
