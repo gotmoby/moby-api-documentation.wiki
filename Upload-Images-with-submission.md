@@ -4,3 +4,5 @@
 All of the images can be uploaded with this request and validated.
 
 The images must be added as a file upload type, _do not base64 encode the images_.
+
+The total size of the images uploaded must not exceed 4 MB currently. This is a size for all of the images combined, in other words the total size of all of the images uploaded combined cannot be over this number.
