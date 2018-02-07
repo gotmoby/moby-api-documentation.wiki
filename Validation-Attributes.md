@@ -68,7 +68,7 @@ Before validating a license you will want to set the attributes to use for valid
 * strIssuingStateName -> 38
 * strNationality -> 11
 * strAge -> 185
-* strRemainderTerm _> 364
+* strRemainderTerm -> 364
 
 
 ##### [All Attributes (use with caution. Not all have been tested)](https://github.com/gotmoby/moby-api-documentation/wiki/All-Validation-Attributes)
