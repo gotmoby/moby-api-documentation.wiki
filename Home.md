@@ -1,6 +1,6 @@
 ## Moby Api Developer Guide
 
- - API version: **0.5.1**
+ - API version: **0.6.0**
 
 
 ### Api Reference (Postman Documentation)
